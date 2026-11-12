@@ -26,12 +26,12 @@ jobs:
           git config --global user.email "welpo@users.noreply.github.com"
 
       - name: Checkout dōteki
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.15'
 
@@ -55,7 +55,7 @@ jobs:
 
       # Update doteki-action.
       - name: Clone doteki-action
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           repository: 'welpo/doteki-action'
           fetch-depth: 0
